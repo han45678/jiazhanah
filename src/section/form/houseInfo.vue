@@ -180,13 +180,14 @@ $house-c2: #000;
 
                 p {
                     line-height: 2.25;
+                    letter-spacing: 0.03em;
 
                     &:nth-child(1) {
                         font-weight: 600;
-                        font-size: sizem(12);
+                        font-size: sizem(15);
 
                         @media screen and (min-width: 768px) {
-                            font-size: size(22);
+                            font-size: size(28);
                         }
 
                         &::after {
@@ -204,10 +205,10 @@ $house-c2: #000;
 
                     &:nth-child(2) {
                         font-weight: 600;
-                        font-size: sizem(16);
+                        font-size: sizem(15);
 
                         @media screen and (min-width: 768px) {
-                            font-size: size(30);
+                            font-size: size(28);
                         }
                     }
                 }

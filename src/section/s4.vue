@@ -14,8 +14,8 @@
           <p>核心居域享繁華</p>
         </div>
         <div class="item" data-aos="zoom-in" data-aos-delay="200">
-          <h3>輕鬆成家</h3>
-          <p>市心甜蜜<span>2</span>字頭</p>
+          <h3>全聯為鄰</h3>
+          <p>日常所需輕鬆買</p>
         </div>
         <div class="item" data-aos="zoom-in" data-aos-delay="400">
           <h3>直抵南科</h3>
