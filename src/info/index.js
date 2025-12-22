@@ -1,4 +1,4 @@
-const caseName = '佳展建設';
+const caseName = '佳展安和';
 export default {
     caseid: '91184de3-cfb1-4bcc-8ca2-d91ef7142c5b',
     address:'臺南市安南區台江大道一段827號',

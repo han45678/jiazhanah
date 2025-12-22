@@ -15,7 +15,7 @@
             佳<br>
             展<br>
             大<br>
-            展
+            方
           </p>
         </div>
         <div class="item">
@@ -24,7 +24,7 @@
             佳<br>
             展<br>
             大<br>
-            方
+            景
           </p>
         </div>
         <div class="item">
